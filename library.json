@@ -1,0 +1,10 @@
+{
+  "name": "Thermistor",
+  "version": "1.0.0",
+  "description": "A Thermistor program is a computer program that reads the temperature in a room",
+ 
+  "license": "MIT",
+
+  "frameworks": "*",
+  "platforms": "*"
+}
